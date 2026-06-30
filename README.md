@@ -2,7 +2,7 @@
 
 An end-to-end data integration pipeline that automates remote REST API ingestion, implements deep Python JSON extraction, stages records into an embedded DuckDB columnar analytics warehouse, and applies SQL modeling to generate account classification marts.
 
-🔗 **[Click Here to View the Live Interactive Dashboard](https://prem-analytics-cloud-api-extraction-pipeline.streamlit.app/)** *(Update this URL once your app finishes deploying!)*
+🔗 **[Click Here to View the Live Interactive Dashboard](https://cloud-api-extraction-pipeline-put32ztdcaqe5wnkcbsubh.streamlit.app)**
 
 ---
 
